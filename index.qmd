@@ -1,0 +1,14 @@
+---
+title: "My quarto demo"
+format: html
+---
+
+## Introduction
+
+This is my Quarto portfolio for PSY6422
+
+```{r}
+data(mtcars)
+plot(mtcars$hp, mtcars$mpg)
+
+```
